@@ -15,7 +15,8 @@ El filtro que se muestra en la parte superioro es una porción del método que s
 En este caso, se muestra como el codigo verifica si la variable que se desea agregar ya existe, y de ser así, esta será sobreescrita. De lo contrario, estos datos pasarían a otra funcion que verificaría si la memoria que debe de usarse sería una de reciclaje o una completamente nueva.
 
 * Como generar y descomprimir los archivos Json que son enviados por medio de los sockets
-``
+
+`
 
     QJsonObject Parser::CreateJsonObj_Address(std::string type, std::string name, std::string value, std::string address){
 
