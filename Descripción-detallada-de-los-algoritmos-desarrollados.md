@@ -2,8 +2,7 @@ Dentro de los algoritmos que se desarrollaron para el corrector funcionamiento d
 
 * Como solicitar memoria en el servidor:
 
-`void Memory::Need_Memory(std::string type, std::string i, std::string name) {
-    if (this->to_recicle.empty()){
+    `if (this->to_recicle.empty()){
         if (this->InUse.exists(name, Memory::InUse.GetHead())){
             this->Rewrite(this->InUse.returnAddress(name, Memory::InUse.GetHead()), this->InUse.returnType(name, Memory::InUse.GetHead()), i);
 
