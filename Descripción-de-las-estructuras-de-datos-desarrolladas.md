@@ -21,3 +21,21 @@ La funcionalidad de la lista enlazada que se encuentra presente dentro del proye
         }
         return flag;
     }
+
+
+Por ejemplo, el método que se encuentra en la parte superior es uno de los más utilizados a lo largo del proyecto, más específicamente en lo relacionado a la manipulación de la memoria. Este metodo se encarga de recorrer la lista y verificar si una variable se encuentra en memoria; es decir, verifica si esta está declarada o no. Gracias a este método, es posible decidir cuando nuevas variables deber de ser sobreescritas o no.
+
+
+``
+
+
+
+    void * Linked_List::returnAddress(std::string name, Node *head) {
+        if (this->lenght() > 0){
+            for ( ; head; head = head->GetNext()){
+                if (head->GetName() == name){
+                    return head->GetAddress();
+                }
+            }
+        }
+    }
