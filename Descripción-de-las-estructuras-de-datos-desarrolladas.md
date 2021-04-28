@@ -39,3 +39,5 @@ Por ejemplo, el método que se encuentra en la parte superior es uno de los más
             }
         }
     }
+
+Nuevamente se puede ejemplificar la funcionalidad de esta lista con el método anterior. Gracias a este, es posible obtener la dirección de memoria especifica, basandose simplemente en que se conoce el nombre de la variable. Esto permite solucionar problemas com el sobreescribir variables de manera correcta.
