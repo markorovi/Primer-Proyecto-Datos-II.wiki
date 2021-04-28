@@ -17,8 +17,8 @@ En este caso, se muestra como el codigo verifica si la variable que se desea agr
 * Como generar y descomprimir los archivos Json que son enviados por medio de los sockets
 
 
-
 `
+
     QJsonObject Parser::CreateJsonObj_Address(std::string type, std::string name, std::string value, std::string address){
 
         QJsonObject obj;
@@ -27,6 +27,7 @@ En este caso, se muestra como el codigo verifica si la variable que se desea agr
         obj["value"] = value.c_str();
         obj["address"] = address.c_str();
         return obj;
-    }`
+    }
+`
 
 
