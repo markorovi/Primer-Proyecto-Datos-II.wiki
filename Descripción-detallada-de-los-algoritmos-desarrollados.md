@@ -10,9 +10,9 @@ Dentro de los algoritmos que se desarrollaron para el correcto funcionamiento de
             std::cout<<"aqui 1"<<std::endl;
         }
 
-El filtro que se muestra en la parte superioro es una porción del método que se encarga de realizar las verificaciones para reconocer de que manera la memoria debera de ser manipulada; es decir, si esta variable debera de tomar el espacio que otra dejo, si debe de generar un espacio en memoria completamente nuevo o si deberá de sobreescribir una ya existente. 
+El filtro que se muestra en la parte superior o es una porción del método que se encarga de realizar las verificaciones para reconocer de que manera la memoria deberá de ser manipulada; es decir, si esta variable deberá de tomar el espacio que otra dejo, si debe de generar un espacio en memoria completamente nuevo o si deberá de sobreescribir una ya existente. 
 
-En este caso, se muestra como el codigo verifica si la variable que se desea agregar ya existe, y de ser así, esta será sobreescrita. De lo contrario, estos datos pasarían a otra funcion que verificaría si la memoria que debe de usarse sería una de reciclaje o una completamente nueva.
+En este caso, se muestra como el código verifica si la variable que se desea agregar ya existe, y de ser así, esta será sobreescrita. De lo contrario, estos datos pasarían a otra función que verificaría si la memoria que debe de usarse sería una de reciclaje o una completamente nueva.
 
 * Como generar y descomprimir los archivos Json que son enviados por medio de los sockets
 
@@ -29,7 +29,23 @@ En este caso, se muestra como el codigo verifica si la variable que se desea agr
         return obj;
     }
 
-Nuevamente, en el código que se muestra en el cuadro superior, se ve uno de los métodos más utilizados por parte del servidor para hacer los envíos al cliente con la información que se obtuvo al realizar la asignación de memoria. Este viene a ser un método estático que forma parte de la clase Parser. Su funcíon es muy sencilla, este esta acargo de generar un QJsonDocument que contiene toda la información que debe ser reenviada al cliente. Cuando este genera el documento, este pasará por otros métodos de Parser los cuales trabajar su tipo de dato y lo convertiran a aquel que sea necesitado para el fin que se necesita.
+Nuevamente, en el código que se muestra en el cuadro superior, se ve uno de los métodos más utilizados por parte del servidor para hacer los envíos al cliente con la información que se obtuvo al realizar la asignación de memoria. Este viene a ser un método estático que forma parte de la clase Parser. Su función es muy sencilla, este se encuentra a cargo de generar un QJsonDocument que contiene toda la información que debe ser reenviada al cliente. Cuando este genera el documento, pasará por otros métodos de Parser los cuales trabajar su tipo de dato y lo convertirán a aquel que sea necesitado para el fin que se necesita.
+
+* Cómo se lee el código
+
+``
+
+    QStringList lines = code.split("\n");
+    lines.removeAll("");
 
 
+    for (int i = 0; i < lines.size(); i++) {
+        words.append(lines[i].split(" "));
+        words[i].removeAll("");
+    }
 
+En este código se muestra un fragmento de uno de los principales códigos del Interpreter, este se encargar de subdividir el código ingresado en una QStringList, el punto en el que se dividen las listas es al ingresar un salto de línea, por lo que cada una de esos QString representan una línea de código, por lo que luego se le vuelve a aplicar el mismo procedimiento a cada uno de esos QString y las QStringList resultantes se almacenan en una QList, luego se realizan diferentes comprobaciones y se eliminan los QString que se encuentren vacíos, ya que estos no aportan al funcionamiento del código.
+
+* Cómo se interpreta el código
+
+No se ha escrito nada aún
