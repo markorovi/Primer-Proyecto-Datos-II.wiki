@@ -11,4 +11,5 @@ Dentro de los algoritmos que se desarrollaron para el corrector funcionamiento d
         }
 
 El filtro que se muestra en la parte superioro es una porción del método que se encarga de realizar las verificaciones para reconocer de que manera la memoria debera de ser manipulada; es decir, si esta variable debera de tomar el espacio que otra dejo, si debe de generar un espacio en memoria completamente nuevo o si deberá de sobreescribir una ya existente. 
+
 En este caso, se muestra como el codigo verifica si la variable que se desea agregar ya existe, y de ser así, esta será sobreescrita. De lo contrario, estos datos pasarían a otra funcion que verificaría si la memoria que debe de usarse sería una de reciclaje o una completamente nueva.
