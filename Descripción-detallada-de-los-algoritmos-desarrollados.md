@@ -23,4 +23,4 @@ Dentro de los algoritmos que se desarrollaron para el corrector funcionamiento d
                     this->to_recicle.erase(it);
                     flag = true;
                     break;
-                } else if (type=="char" and closest >= 1){`...
+                } else if (type=="char" and closest >= 1){`
