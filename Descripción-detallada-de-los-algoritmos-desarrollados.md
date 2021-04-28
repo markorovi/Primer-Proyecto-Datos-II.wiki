@@ -33,7 +33,7 @@ Nuevamente, en el código que se muestra en el cuadro superior, se ve uno de los
 
 * Cómo se lee el código
 
-
+``
 
     QStringList lines = code.split("\n");
     lines.removeAll("");
