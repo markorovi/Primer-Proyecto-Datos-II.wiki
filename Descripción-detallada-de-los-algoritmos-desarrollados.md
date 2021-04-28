@@ -18,7 +18,6 @@ En este caso, se muestra como el codigo verifica si la variable que se desea agr
 
 `
     QJsonObject Parser::CreateJsonObj_Address(std::string type, std::string name, std::string value, std::string address){
-    
         QJsonObject obj;
         obj["type"] = type.c_str();
         obj["name"] = name.c_str();
