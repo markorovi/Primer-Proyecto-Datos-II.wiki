@@ -29,5 +29,7 @@ En este caso, se muestra como el codigo verifica si la variable que se desea agr
         return obj;
     }
 
+Nuevamente, en el código que se muestra en el cuadro superior, se ve uno de los métodos más utilizados por parte del servidor para hacer los envíos al cliente con la información que se obtuvo al realizar la asignación de memoria. Este viene a ser un método estático que forma parte de la clase Parser. Su funcíon es muy sencilla, este esta acargo de generar un QJsonDocument que contiene toda la información que debe ser reenviada al cliente. Cuando este genera el documento, este pasará por otros métodos de Parser los cuales trabajar su tipo de dato y lo convertiran a aquel que sea necesitado para el fin que se necesita.
+
 
 
