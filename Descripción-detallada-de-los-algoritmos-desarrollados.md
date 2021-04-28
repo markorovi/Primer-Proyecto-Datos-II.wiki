@@ -48,7 +48,10 @@ En este código se muestra un fragmento de uno de los principales códigos del I
 
 * Cómo se interpreta el código
 
+
 ``
+
+
     QString type = words[line][0];
     QString label = words[line][1];
     QString Value = words[line][3];
