@@ -48,4 +48,16 @@ En este código se muestra un fragmento de uno de los principales códigos del I
 
 * Cómo se interpreta el código
 
+``
+
+                                            QString type = words[line][0];
+                                            QString label = words[line][1];
+                                            QString Value = words[line][3];
+
+                                            doc.setObject(Parser::CreateJsonObj_NoAddress(type.toStdString(), label.toStdString(), Value.toStdString()));
+                                            std::string Json= Parser::ReturnChar(doc); //String to char (to be able to send it through sockets) //Lo pasa a string
+                                            MainWindow::setJson(Json);
+
+
 No se ha escrito nada aún
+
