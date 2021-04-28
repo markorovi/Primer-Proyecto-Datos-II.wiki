@@ -2,10 +2,10 @@ Dentro de los algoritmos que se desarrollaron para el corrector funcionamiento d
 
 * Como solicitar memoria en el servidor:
 
-        `if (this->InUse.exists(name, Memory::InUse.GetHead())){
+        if (this->InUse.exists(name, Memory::InUse.GetHead())){
             this->Rewrite(this->InUse.returnAddress(name, Memory::InUse.GetHead()), this->InUse.returnType(name, Memory::InUse.GetHead()), i);
 
         }else if (!this->InUse.exists(name, Memory::InUse.GetHead())){
             this->Using_Memory(type, i, name);
             std::cout<<"aqui 1"<<std::endl;
-        }`
+        }
