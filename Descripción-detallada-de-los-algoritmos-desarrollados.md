@@ -9,3 +9,5 @@ Dentro de los algoritmos que se desarrollaron para el corrector funcionamiento d
             this->Using_Memory(type, i, name);
             std::cout<<"aqui 1"<<std::endl;
         }
+
+El filtro que se muestra en la parte s
