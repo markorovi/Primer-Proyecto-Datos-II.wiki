@@ -49,15 +49,13 @@ En este código se muestra un fragmento de uno de los principales códigos del I
 * Cómo se interpreta el código
 
 ``
-
-                                            QString type = words[line][0];
-                                            QString label = words[line][1];
-                                            QString Value = words[line][3];
-
-                                            doc.setObject(Parser::CreateJsonObj_NoAddress(type.toStdString(), label.toStdString(), Value.toStdString()));
-                                            std::string Json= Parser::ReturnChar(doc); //String to char (to be able to send it through sockets) //Lo pasa a string
-                                            MainWindow::setJson(Json);
+    QString type = words[line][0];
+    QString label = words[line][1];
+    QString Value = words[line][3];
+    doc.setObject(Parser::CreateJsonObj_NoAddress(type.toStdString(), label.toStdString(), Value.toStdString()));
+    std::string Json= Parser::ReturnChar(doc); //String to char                  
+    stringMainWindow::setJson(Json);
 
 
-No se ha escrito nada aún
+Este segmento de código muestra la declaración de una variable luego de que el Interpreter realice la comprobaciones necesarias para determinar si es posible instanciar la variable escrita en el código, en este se muestra que se le pasan valores en forma de string a un QJsonDocument que luego se es convertido mediante el Parser a un string, por último le envía este valor a MainWindow y a su vez, esta lo envía al servidor mediante el cliente 
 
